@@ -10,7 +10,7 @@ Note! PDFIUMCORE_PRINTER_ORIENTATION_FIX and PDFIUMCORE_PRINTER_COPIES_COLLATE_F
 
 ## Supports
 
-AlphaSkins (native) - https://www.alphaskins.com/
+AlphaSkins (native)
 
 ## Defines
 
